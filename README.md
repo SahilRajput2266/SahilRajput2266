@@ -55,12 +55,18 @@ Availability: Open for High-Impact Roles & Scalable Projects 🚀
 
 ### 🚀 `02 // FEATURED SYSTEMS`
 
-- **[Portfolio & AI-Powered CMS](https://sahilchauhan.is-a.dev)** — Personal portfolio and custom admin CMS built with Next.js 15, React 19, TypeScript, and AI-assisted workflows.
-- **Zavio** — Real-time messaging ecosystem with sub-8ms edge WebSockets, glassmorphism UI, and 1-click PWA install. *(Private Production)*
-- **[PulseChat](https://github.com/SahilRajput2266/PulseChat)** — Multi-tenant WhatsApp Web platform with strict zero-leak chat isolation and document archiving.
-- **[SyncBoard](https://github.com/SahilRajput2266/SyncBoard)** — Real-time collaborative whiteboard with live multiplayer cursors and zero-config room routing.
-- **[PeerDrop](https://github.com/SahilRajput2266/PeerDrop)** — Zero-knowledge browser-to-browser P2P encrypted file sharing over WebRTC DataChannels.
-- **[HookRelay](https://github.com/SahilRajput2266/HookRelay)** — Distributed real-time webhook inspector, event replay forwarder, and HTTP payload debugger.
+- **[Portfolio & AI-Powered CMS](https://sahilchauhan.is-a.dev)**
+  - Next.js 15, Express, and MongoDB platform featuring 12 service pages and 8 live demos (`/demos`).
+  - OAuth 2.1 MCP server for ChatGPT, Google Search Console, and Telegram automation.
+- **Real Estate CRM Platform**
+  - MongoDB aggregation pipelines for high-precision buyer-inventory matching.
+  - Strict multi-tenant isolation with automated WhatsApp lead alerts.
+- **Security Kiosk Platform**
+  - Flutter + native Kotlin Android Device Administrator lockdown engine.
+  - Node.js and MongoDB telemetry backend for real-time device & visitor monitoring.
+- **Multi-Warehouse ERP & Inventory**
+  - PHP & MySQL transactional stock sync across multiple depots.
+  - Automated WhatsApp sales notifications and billing workflows.
 
 ---
 
