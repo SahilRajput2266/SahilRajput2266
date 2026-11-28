@@ -14,7 +14,10 @@
 
 <!-- Quick Social Badges & Status -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/sahil-chauhan-6bb687237" target="_blank">
+  <a href="https://sahilchauhan.is-a.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-sahilchauhan.is--a.dev-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/sahil-chauhan-610196236" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Sahil%20Chauhan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:sahilrajput6244@gmail.com">
@@ -41,10 +44,11 @@
 
 ```yaml
 Developer: Sahil Chauhan (Sahil Rajput)
-Title: Full-Stack Software Engineer & Digital Architect
-Core Stack: React.js, Next.js, Node.js, Express, MongoDB, Socket.IO, TypeScript
+Title: Full-Stack Developer & Systems Architect
+Core Stack: Next.js 15, React 19, TypeScript, Node.js, Express, MongoDB, MySQL, Redis, MCP / AI Integrations
 Passions: Ultra-low latency communication, intuitive UI/UX, and robust distributed backends
 Philosophy: "Engineered for speed, built for scale, crafted with precision."
+Portfolio: https://sahilchauhan.is-a.dev
 Location: India ðŸ‡®ðŸ‡³
 Availability: Open for High-Impact Roles, Collaborations & Scalable Projects ðŸš€
 ```
@@ -467,16 +471,16 @@ Availability: Open for High-Impact Roles, Collaborations & Scalable Projects ðŸš
 
 <!-- Visual Skill Icons Bar -->
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,redux,tailwind,html,css,git,github,postman,vite,vscode,npm,vercel,linux&perline=10" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,mysql,redis,tailwind,html,css,git,github,postman,vite,vscode,npm,vercel,linux&perline=10" alt="Tech Stack Icons" />
 </a>
 
 <br/><br/>
 
 | Layer | Technologies, Frameworks & Tooling |
 | :--- | :--- |
-| **Frontend Architecture** | `React 18`, `Next.js 14/15`, `TypeScript`, `JavaScript (ES6+)`, `Tailwind CSS`, `Redux Toolkit`, `Framer Motion`, `HTML5 / CSS3` |
-| **Backend & Real-Time** | `Node.js`, `Express.js`, `Socket.IO`, `WebSockets`, `REST APIs`, `JWT Security`, `Middleware Engineering` |
-| **Database & Storage** | `MongoDB`, `Mongoose ODM`, `MySQL`, `Cloudinary CDN`, `IndexedDB` |
+| **Frontend Architecture** | `Next.js 15`, `React 19`, `TypeScript`, `JavaScript (ES6+)`, `Tailwind CSS`, `Redux Toolkit`, `Framer Motion`, `HTML5 / CSS3` |
+| **Backend & Real-Time** | `Node.js`, `Express`, `MCP / AI Integrations`, `Socket.IO`, `WebSockets`, `REST APIs`, `JWT Security`, `Middleware Engineering` |
+| **Database & Storage** | `MongoDB`, `MySQL`, `Redis`, `Mongoose ODM`, `Cloudinary CDN`, `IndexedDB` |
 | **Engineering Workflow** | `Git`, `GitHub Actions`, `Postman`, `Vite`, `VS Code`, `npm / yarn`, `Vercel`, `Linux Shell` |
 
 </div>
@@ -514,7 +518,11 @@ Availability: Open for High-Impact Roles, Collaborations & Scalable Projects ðŸš
 <p>Whether you're looking to build a high-performance web app, discuss software architecture, or explore new opportunities, my inbox is always open!</p>
 
 <p>
-  <a href="https://www.linkedin.com/in/sahil-chauhan-6bb687237" target="_blank">
+  <a href="https://sahilchauhan.is-a.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/sahil-chauhan-610196236" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
